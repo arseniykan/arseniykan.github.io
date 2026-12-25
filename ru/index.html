@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<!-- Based on al-folio by Maruan Al-Shedivat, MIT License, see ../assets/LICENSE-template.txt -->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сайт Арсения Кана</title>
+<meta name="description" content="Магистрант-исследователь в UNIST, Южная Корея. Цифровые двойники, обучение с подкреплением, оптимизация и анализ данных.">
+<link rel="canonical" href="https://arseniykan.github.io/ru/">
+<link rel="alternate" hreflang="en" href="https://arseniykan.github.io/">
+<link rel="alternate" hreflang="ru" href="https://arseniykan.github.io/ru/">
+<link rel="alternate" hreflang="kk" href="https://arseniykan.github.io/kk/">
+<link rel="alternate" hreflang="ko" href="https://arseniykan.github.io/ko/">
+<link rel="alternate" hreflang="x-default" href="https://arseniykan.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://arseniykan.github.io/ru/">
+<meta property="og:title" content="Сайт Арсения Кана">
+<meta property="og:description" content="Магистрант-исследователь в UNIST, Южная Корея. Цифровые двойники, обучение с подкреплением, оптимизация и анализ данных.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/favicon.svg?v=2" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Арсений Кан", "alternateName": "Arseniy Kan", "jobTitle": "Магистрант-исследователь", "affiliation": {"@type": "CollegeOrUniversity", "name": "Ulsan National Institute of Science and Technology"}, "url": "https://arseniykan.github.io/", "sameAs": ["https://www.linkedin.com/in/arseniykan/", "https://www.kaggle.com/arseniykan", "https://github.com/arseniykan"]}</script>
+<script>
+  // The theme is set before the first paint: the saved choice, otherwise the setting of the device
+  (function (root) {
+    var choice = null;
+    try { choice = localStorage.getItem("theme"); } catch (e) {}
+    root.classList.add("js");
+    root.dataset.themeSetting = choice || "system";
+    root.dataset.theme = choice || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  })(document.documentElement);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300..700;1,300..700&amp;family=Roboto+Mono:wght@400&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=9">
+<script src="../assets/site.js?v=2" defer></script>
+</head>
+<body>
+
+<svg class="symbols" aria-hidden="true">
+  <symbol id="linkedin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 0 0 0-24zM8.086 6.66a1.24 1.24 0 1 0 0 2.48a1.24 1.24 0 0 0 0-2.48zM7.017 10.08h2.138v6.871H7.017zM17.152 16.951h-2.132v-3.341c0-.797-.016-1.822-1.111-1.822-1.112 0-1.282.867-1.282 1.763v3.4H10.495V10.08h2.048v.937h.028c.286-.54.982-1.11 2.022-1.11 2.161 0 2.56 1.422 2.56 3.273z"/></symbol>
+  <symbol id="kaggle" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 0 0 0-24zM15.99 18.641c-.012.052-.066.079-.157.079h-1.758c-.105 0-.197-.046-.276-.139l-2.9-3.69-.811.769v2.862c0 .132-.066.197-.197.197H8.531c-.132 0-.198-.066-.198-.197V5.478c0-.13.066-.198.198-.198h1.361c.131 0 .197.067.197.198v8.032l3.474-3.512c.092-.092.185-.138.277-.138h1.814c.081 0 .132.034.16.101.026.083.019.143-.02.176l-3.671 3.553 3.828 4.764c.053.058.066.116.039.188z"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1.5A7.5 7.5 0 0 0 4.5 9c0 5.6 7.5 13.5 7.5 13.5s7.5-7.9 7.5-13.5A7.5 7.5 0 0 0 12 1.5zM12 6.25a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 0 1 0-5.5z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 1.75v2.25M12 20v2.25M1.75 12H4M20 12h2.25M4.75 4.75l1.6 1.6M17.65 17.65l1.6 1.6M4.75 19.25l1.6-1.6M17.65 6.35l1.6-1.6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14.7A9.3 9.3 0 1 1 9.3 3.1a7.6 7.6 0 0 0 11.6 11.6z"/></symbol>
+  <symbol id="half" viewBox="0 0 24 24"><path d="M11.25 2.5a9.5 9.5 0 0 0 0 19zM12.75 7.05a5 5 0 0 1 0 9.9z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M13.85 2.25v1.6M13.85 20.15v1.6M20.5 12h1.75M18 5.2l1.15-1.15M18 18.8l1.15 1.15"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<header class="navbar">
+  <div class="container">
+    <nav class="languages" aria-label="Язык">
+      <a href="../" lang="en" hreflang="en" title="English">Eng</a>
+      <a href="./" lang="ru" hreflang="ru" title="Русский" aria-current="page">Рус</a>
+      <a href="../kk/" lang="kk" hreflang="kk" title="Қазақша">Қаз</a>
+      <a href="../ko/" lang="ko" hreflang="ko" title="한국어">한국어</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Меню"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="Меню">
+      <a href="#about" data-text="Обо мне">Обо мне</a>
+      <a href="#competitions" data-text="Соревнования">Соревнования</a>
+      <a href="#research" data-text="Исследование">Исследование</a>
+      <a href="#experience" data-text="Опыт">Опыт</a>
+      <a href="#education" data-text="Образование">Образование</a>
+      <a href="#projects" data-text="Проекты">Проекты</a>
+      <a href="#skills" data-text="Навыки">Навыки</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-label="Цветовая тема" data-system="как на устройстве" data-light="светлая" data-dark="тёмная">
+      <svg class="icon system" aria-hidden="true"><use href="#half"/></svg>
+      <svg class="icon light" aria-hidden="true"><use href="#sun"/></svg>
+      <svg class="icon dark" aria-hidden="true"><use href="#moon"/></svg>
+    </button>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main class="container" id="main" tabindex="-1">
+
+  <section class="about" id="about" aria-labelledby="name">
+    <div class="hero">
+      <div class="photo"><img src="../assets/photo.webp" width="800" height="800" alt="Арсений Кан на фоне моста Золотые Ворота"></div>
+      <header>
+        <h1 id="name">Арсений Кан</h1>
+        <p class="role">Магистрант-исследователь в UNIST</p>
+        <p class="role-note">Лаборатория обработки сигналов, Ульсанский национальный институт науки и технологий, Южная Корея</p>
+      </header>
+    </div>
+
+    <ul class="links" aria-label="Контакты">
+      <li><a class="btn" href="https://www.linkedin.com/in/arseniykan/" target="_blank" rel="me noopener"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn<span class="sr-only"> (откроется в новой вкладке)</span></a></li>
+      <li><a class="btn" href="https://www.kaggle.com/arseniykan" target="_blank" rel="me noopener"><svg class="icon" aria-hidden="true"><use href="#kaggle"/></svg>Kaggle<span class="sr-only"> (откроется в новой вкладке)</span></a></li>
+      <li><a class="btn" href="https://github.com/arseniykan" target="_blank" rel="me noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub<span class="sr-only"> (откроется в новой вкладке)</span></a></li>
+    </ul>
+
+    <p class="intro">Учусь в магистратуре UNIST по электротехнике, бакалавриат окончил в KAIST. Занимаюсь физическим ИИ (Physical AI): разрабатываю GPU-симуляторы и тренирую в них роботов методом обучения с подкреплением. Работал аналитиком данных в Kaspi.kz и стажёром-консультантом в BCG. В 2026 году мои команды заняли 3‑е&nbsp;место из 958 в Optimization Grand Challenge и 7‑е&nbsp;из 1448 в Wunder Connectome.</p>
+    <p class="intro">Я из Атырау, Казахстан. В Южную Корею приехал в 2021 году.</p>
+
+    <h2 class="sr-only">Чем я занимаюсь</h2>
+    <ul class="news rows">
+      <li>
+        <h3 class="when">Робототехника и моделирование</h3>
+        <p>Цифровые двойники в NVIDIA Isaac Sim и роботы, которые справляются с деталями, не встречавшимися при обучении</p>
+      </li>
+      <li>
+        <h3 class="when">Оптимизация</h3>
+        <p>Алгоритмы размещения и планирования, проверенные в соревновании на задаче верфи</p>
+      </li>
+      <li>
+        <h3 class="when">Анализ данных</h3>
+        <p>Сегментация клиентов, прогнозные модели и дашборды для сервиса, у которого больше 14&nbsp;млн пользователей</p>
+      </li>
+      <li>
+        <h3 class="when">Консалтинг</h3>
+        <p>Стратегия внедрения генеративного ИИ для горнодобывающей компании, анализ требований регулятора для банка</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="competitions" aria-labelledby="competitions-title">
+    <h2 id="competitions-title">Соревнования</h2>
+    <ul class="news">
+      <li>
+        <p class="when">2026</p>
+        <div>
+          <h3>Optimization Grand Challenge 2026</h3>
+          <p class="result"><b class="badge">3-е</b> место среди 958 команд из 55 стран</p>
+          <dl class="facts">
+            <div><dt>Приз</dt> <dd>25&nbsp;млн&nbsp;вон</dd></div>
+            <div><dt>Организатор</dt> <dd>LG&nbsp;CNS и Корейское общество промышленной инженерии (KIIE)</dd></div>
+            <div><dt>Локация</dt> <dd>Южная Корея</dd></div>
+          </dl>
+          <p>Ежегодное международное соревнование, которое проводят с 2024 года. Команды пишут алгоритмы оптимизации для реальных задач промышленности. Задача 2026 года пришла из судостроения: решить, куда, когда и в каком положении поставить каждый блок корабля на ограниченной площади верфи. Блоки не должны сталкиваться, кран должен доставать до них сверху, а сроки сдачи нужно соблюсти. Соревнование шло с июня по сентябрь: предварительный этап, основной этап и финал для шести лучших команд.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">2026</p>
+        <div>
+          <h3>Wunder Connectome 2026</h3>
+          <p class="result"><b class="badge">7-е</b> место среди 1448 команд</p>
+          <dl class="facts">
+            <div><dt>Приз</dt> <dd>$700</dd></div>
+            <div><dt>Организатор</dt> <dd>Wunder Fund, компания высокочастотной торговли</dd></div>
+            <div><dt>Локация</dt> <dd>Онлайн</dd></div>
+          </dl>
+          <p>Двухмесячное соревнование по машинному обучению на реальных рыночных данных. Нужно было предсказать будущие движения цен нескольких связанных инструментов по биржевым стаканам и сделкам. Данные состояли из последовательностей по 20&nbsp;000 состояний рынка, примерно с 200 признаками в каждом. Модели должны были укладываться в строгий лимит процессорного времени, а итоговый рейтинг считали на скрытых данных.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">2024</p>
+        <div>
+          <h3>Global Entrepreneurship Summer School</h3>
+          <p class="result"><b class="badge">Выиграл</b> отбор в финальный этап в Кремниевой долине</p>
+          <dl class="facts">
+            <div><dt>Приз</dt> <dd>Best Epilogue Award</dd></div>
+            <div><dt>Организатор</dt> <dd>KAIST</dd></div>
+            <div><dt>Локация</dt> <dd>Санта-Клара, Калифорния, США</dd></div>
+          </dl>
+          <p>Программа по глобальному предпринимательству для отобранных студентов, прошла в июне 2024 года. Главной задачей было разработать в команде бизнес-модель и представить её инвесторам Кремниевой долины. Программа началась в KAIST в Тэджоне и продолжилась неделей в Кремниевой долине: лекции, встречи с менторами и визиты в компании.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">2022</p>
+        <div>
+          <h3>Hana Bank Data Science Competition</h3>
+          <p class="result"><b class="badge">2-е</b> место среди 40 команд</p>
+          <dl class="facts">
+            <div><dt>Приз</dt> <dd>2&nbsp;млн&nbsp;вон</dd></div>
+            <div><dt>Организатор</dt> <dd>Hana Bank</dd></div>
+            <div><dt>Локация</dt> <dd>Южная Корея</dd></div>
+          </dl>
+          <p>Соревнование по анализу данных, которое один из крупнейших банков Южной Кореи проводил с сентября по декабрь 2022 года. Нужно было определить, кто из клиентов ведёт бизнес, по тому, как они пользуются банковским приложением.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="research" aria-labelledby="research-title">
+    <h2 id="research-title">Исследование</h2>
+    <h3>Учу роботов красить слоем нужной толщины</h3>
+    <p class="intro">Окрашенную деталь оценивают по толщине сухого слоя, поэтому покрыть всю поверхность ещё недостаточно. Я разработал GPU-симулятор окраски на базе NVIDIA Isaac Sim и натренировал в нём две модели управления методом обучения с подкреплением. Первая планирует траекторию краскораспылителя. Вторая меняет его скорость, расстояние и наклон по мере того, как нарастает слой. Обе работают на новых деталях без дообучения.</p>
+  </section>
+
+  <section class="card" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">Опыт</h2>
+    <ul class="cv">
+      <li>
+        <div class="date">
+          <p class="badge">март 2025&nbsp;– сейчас</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Ульсан, Южная Корея</p>
+        </div>
+        <div>
+          <h3>Магистрант-исследователь</h3>
+          <p class="org">UNIST, лаборатория обработки сигналов</p>
+          <p>Проект с промышленностью по роботизированной окраске автодеталей: разработал симулятор, натренировал две модели управления методом обучения с подкреплением и сравнил их с другими методами. Ещё отвечаю за четыре GPU-сервера лаборатории, на которых работают 14 исследователей.</p>
+        </div>
+      </li>
+      <li>
+        <div class="date">
+          <p class="badge">июль&nbsp;– сентябрь 2025</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Алматы, Казахстан</p>
+        </div>
+        <div>
+          <h3>Стажёр-консультант</h3>
+          <p class="org">Boston Consulting Group</p>
+          <p>Работал над стратегией внедрения генеративного ИИ для горнодобывающей компании: от выбора сценариев до инструмента, проверенного на производстве. Анализировал требования Базеля&nbsp;III для банка в Центральной Азии. Один из 7 стажёров, отобранных из 2000 кандидатов.</p>
+        </div>
+      </li>
+      <li>
+        <div class="date">
+          <p class="badge">октябрь 2024&nbsp;– февраль 2025</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Алматы, Казахстан</p>
+        </div>
+        <div>
+          <h3>Аналитик данных</h3>
+          <p class="org">Kaspi.kz</p>
+          <p>Сегментация клиентов и прогнозные модели для сервиса Kaspi Pay, у которого больше 14&nbsp;млн активных пользователей. Автоматизировал отчёты по KPI и дашборды для бизнес-команд.</p>
+        </div>
+      </li>
+      <li>
+        <div class="date">
+          <p class="badge">декабрь 2023&nbsp;– март 2024</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>Тэджон, Южная Корея</p>
+        </div>
+        <div>
+          <h3>Стажёр-аналитик данных</h3>
+          <p class="org">StoryDX</p>
+          <p>Анализ поведения пользователей игры по финансовой грамотности. Построил пайплайн от базы данных до дашборда.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card" id="education" aria-labelledby="education-title">
+    <h2 id="education-title">Образование</h2>
+    <ul class="cv">
+      <li>
+        <div class="date"><p class="badge">2025–2027</p></div>
+        <div>
+          <h3>Магистратура, электротехника</h3>
+          <p class="org">UNIST</p>
+        </div>
+      </li>
+      <li>
+        <div class="date"><p class="badge">2020–2024</p></div>
+        <div>
+          <h3>Бакалавриат, электротехника. Дополнительная специальность (minor): промышленная и системная инженерия</h3>
+          <p class="org">KAIST</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">Проекты на GitHub</h2>
+    <ul class="projects">
+      <li class="card">
+        <h3><a href="https://github.com/arseniykan/drawing-with-llms" target="_blank" rel="noopener">Drawing with LLMs<span class="sr-only"> (откроется в новой вкладке)</span></a></h3>
+        <p>Решение для соревнования Kaggle: превращает текстовое описание в SVG-рисунок меньше 10&nbsp;КБ. Stable Diffusion XL рисует картинку, а код перерисовывает её многоугольниками. 154-е место среди 1309 команд.</p>
+        <p class="repo"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>2025</p>
+      </li>
+      <li class="card">
+        <h3><a href="https://github.com/arseniykan/llm_explainable_drift" target="_blank" rel="noopener">Объяснение изменений в процессах с помощью LLM<span class="sr-only"> (откроется в новой вкладке)</span></a></h3>
+        <p>Статистика находит момент, когда бизнес-процесс изменился, а языковые модели объясняют это изменение простыми словами. Сравниваются GPT, Claude и Gemini.</p>
+        <p class="repo"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>2025</p>
+      </li>
+      <li class="card">
+        <h3><a href="https://github.com/arseniykan/money-cycle-dashboard" target="_blank" rel="noopener">Дашборд Money Cycle<span class="sr-only"> (откроется в новой вкладке)</span></a></h3>
+        <p>Интерактивный дашборд для игры по финансовой грамотности: сыгранные партии, победы, вложения и страница каждого игрока. Сделан на Python, Dash и Plotly, данные вымышленные, для демонстрации.</p>
+        <p class="repo"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>2024</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-title">
+    <h2 id="skills-title">Навыки</h2>
+    <ul class="news rows">
+      <li>
+        <h3 class="when">Моделирование и робототехника</h3>
+        <p><code>NVIDIA Isaac Sim</code> <code>Isaac Lab</code> <code>MuJoCo</code> <code>Genesis</code> <code>Pinocchio</code></p>
+      </li>
+      <li>
+        <h3 class="when">Машинное обучение</h3>
+        <p><code>PyTorch</code> <code>PPO</code> <code>Stable Baselines3</code> <code>scikit-learn</code> <code>OpenCV</code></p>
+      </li>
+      <li>
+        <h3 class="when">Оптимизация</h3>
+        <p><code>CP-SAT</code> <code>Gurobi</code> <code>имитация отжига</code> <code>поиск в больших окрестностях</code></p>
+      </li>
+      <li>
+        <h3 class="when">Данные</h3>
+        <p><code>SQL</code> <code>PySpark</code> <code>ClickHouse</code> <code>Airflow</code> <code>Power BI</code> <code>Tableau</code></p>
+      </li>
+      <li>
+        <h3 class="when">Разработка</h3>
+        <p><code>Python</code> <code>C++</code> <code>Docker</code> <code>Linux</code> <code>Git</code> <code>Google Cloud</code></p>
+      </li>
+      <li>
+        <h3 class="when">Языки</h3>
+        <p>Русский (родной), английский (свободно), казахский (высокий уровень), корейский (средний уровень)</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="social" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">Связаться со мной</h2>
+    <ul class="contact-icons">
+      <li><a href="https://www.linkedin.com/in/arseniykan/" target="_blank" rel="me noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn<span class="sr-only"> (откроется в новой вкладке)</span></a></li>
+      <li><a href="https://www.kaggle.com/arseniykan" target="_blank" rel="me noopener"><svg aria-hidden="true"><use href="#kaggle"/></svg>Kaggle<span class="sr-only"> (откроется в новой вкладке)</span></a></li>
+      <li><a href="https://github.com/arseniykan" target="_blank" rel="me noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<span class="sr-only"> (откроется в новой вкладке)</span></a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="container">© Арсений Кан. Обновлено: <time datetime="2026-12-26">26 декабря 2026&nbsp;г.</time></p>
+</footer>
+
+</body>
+</html>

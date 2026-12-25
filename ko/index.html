@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<!-- Based on al-folio by Maruan Al-Shedivat, MIT License, see ../assets/LICENSE-template.txt -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>강 아르세니의 웹사이트</title>
+<meta name="description" content="한국 UNIST 석사과정 연구원. 디지털 트윈, 강화학습, 최적화, 데이터 분석.">
+<link rel="canonical" href="https://arseniykan.github.io/ko/">
+<link rel="alternate" hreflang="en" href="https://arseniykan.github.io/">
+<link rel="alternate" hreflang="ru" href="https://arseniykan.github.io/ru/">
+<link rel="alternate" hreflang="kk" href="https://arseniykan.github.io/kk/">
+<link rel="alternate" hreflang="ko" href="https://arseniykan.github.io/ko/">
+<link rel="alternate" hreflang="x-default" href="https://arseniykan.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://arseniykan.github.io/ko/">
+<meta property="og:title" content="강 아르세니의 웹사이트">
+<meta property="og:description" content="한국 UNIST 석사과정 연구원. 디지털 트윈, 강화학습, 최적화, 데이터 분석.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../assets/favicon.svg?v=2" type="image/svg+xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "강 아르세니", "alternateName": "Arseniy Kan", "jobTitle": "석사과정 연구원", "affiliation": {"@type": "CollegeOrUniversity", "name": "Ulsan National Institute of Science and Technology"}, "url": "https://arseniykan.github.io/", "sameAs": ["https://www.linkedin.com/in/arseniykan/", "https://www.kaggle.com/arseniykan", "https://github.com/arseniykan"]}</script>
+<script>
+  // The theme is set before the first paint: the saved choice, otherwise the setting of the device
+  (function (root) {
+    var choice = null;
+    try { choice = localStorage.getItem("theme"); } catch (e) {}
+    root.classList.add("js");
+    root.dataset.themeSetting = choice || "system";
+    root.dataset.theme = choice || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  })(document.documentElement);
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300..700;1,300..700&amp;family=Roboto+Mono:wght@400&amp;family=Noto+Sans+KR:wght@300..700&amp;display=swap">
+<link rel="stylesheet" href="../assets/site.css?v=9">
+<script src="../assets/site.js?v=2" defer></script>
+</head>
+<body>
+
+<svg class="symbols" aria-hidden="true">
+  <symbol id="linkedin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 0 0 0-24zM8.086 6.66a1.24 1.24 0 1 0 0 2.48a1.24 1.24 0 0 0 0-2.48zM7.017 10.08h2.138v6.871H7.017zM17.152 16.951h-2.132v-3.341c0-.797-.016-1.822-1.111-1.822-1.112 0-1.282.867-1.282 1.763v3.4H10.495V10.08h2.048v.937h.028c.286-.54.982-1.11 2.022-1.11 2.161 0 2.56 1.422 2.56 3.273z"/></symbol>
+  <symbol id="kaggle" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 0a12 12 0 1 0 0 24a12 12 0 0 0 0-24zM15.99 18.641c-.012.052-.066.079-.157.079h-1.758c-.105 0-.197-.046-.276-.139l-2.9-3.69-.811.769v2.862c0 .132-.066.197-.197.197H8.531c-.132 0-.198-.066-.198-.197V5.478c0-.13.066-.198.198-.198h1.361c.131 0 .197.067.197.198v8.032l3.474-3.512c.092-.092.185-.138.277-.138h1.814c.081 0 .132.034.16.101.026.083.019.143-.02.176l-3.671 3.553 3.828 4.764c.053.058.066.116.039.188z"/></symbol>
+  <symbol id="github" viewBox="0 0 24 24"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 1.5A7.5 7.5 0 0 0 4.5 9c0 5.6 7.5 13.5 7.5 13.5s7.5-7.9 7.5-13.5A7.5 7.5 0 0 0 12 1.5zM12 6.25a2.75 2.75 0 1 1 0 5.5a2.75 2.75 0 0 1 0-5.5z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 1.75v2.25M12 20v2.25M1.75 12H4M20 12h2.25M4.75 4.75l1.6 1.6M17.65 17.65l1.6 1.6M4.75 19.25l1.6-1.6M17.65 6.35l1.6-1.6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14.7A9.3 9.3 0 1 1 9.3 3.1a7.6 7.6 0 0 0 11.6 11.6z"/></symbol>
+  <symbol id="half" viewBox="0 0 24 24"><path d="M11.25 2.5a9.5 9.5 0 0 0 0 19zM12.75 7.05a5 5 0 0 1 0 9.9z"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M13.85 2.25v1.6M13.85 20.15v1.6M20.5 12h1.75M18 5.2l1.15-1.15M18 18.8l1.15 1.15"/></symbol>
+</svg>
+
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="navbar">
+  <div class="container">
+    <nav class="languages" aria-label="언어">
+      <a href="../" lang="en" hreflang="en" title="English">Eng</a>
+      <a href="../ru/" lang="ru" hreflang="ru" title="Русский">Рус</a>
+      <a href="../kk/" lang="kk" hreflang="kk" title="Қазақша">Қаз</a>
+      <a href="./" lang="ko" hreflang="ko" title="한국어" aria-current="page">한국어</a>
+    </nav>
+    <button class="menu-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="메뉴"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu" aria-label="메뉴">
+      <a href="#about" data-text="소개">소개</a>
+      <a href="#competitions" data-text="대회">대회</a>
+      <a href="#research" data-text="연구">연구</a>
+      <a href="#experience" data-text="경력">경력</a>
+      <a href="#education" data-text="학력">학력</a>
+      <a href="#projects" data-text="프로젝트">프로젝트</a>
+      <a href="#skills" data-text="기술">기술</a>
+    </nav>
+    <button class="theme-toggle" type="button" data-label="색상 테마" data-system="기기 설정과 동일" data-light="밝게" data-dark="어둡게">
+      <svg class="icon system" aria-hidden="true"><use href="#half"/></svg>
+      <svg class="icon light" aria-hidden="true"><use href="#sun"/></svg>
+      <svg class="icon dark" aria-hidden="true"><use href="#moon"/></svg>
+    </button>
+  </div>
+  <div class="progress" aria-hidden="true"></div>
+</header>
+
+<main class="container" id="main" tabindex="-1">
+
+  <section class="about" id="about" aria-labelledby="name">
+    <div class="hero">
+      <div class="photo"><img src="../assets/photo.webp" width="800" height="800" alt="금문교를 배경으로 선 강 아르세니"></div>
+      <header>
+        <h1 id="name">강 아르세니</h1>
+        <p class="role">UNIST 석사과정 연구원</p>
+        <p class="role-note">울산과학기술원 신호처리연구실</p>
+      </header>
+    </div>
+
+    <ul class="links" aria-label="연락처">
+      <li><a class="btn" href="https://www.linkedin.com/in/arseniykan/" target="_blank" rel="me noopener"><svg class="icon" aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn<span class="sr-only"> (새 탭에서 열림)</span></a></li>
+      <li><a class="btn" href="https://www.kaggle.com/arseniykan" target="_blank" rel="me noopener"><svg class="icon" aria-hidden="true"><use href="#kaggle"/></svg>Kaggle<span class="sr-only"> (새 탭에서 열림)</span></a></li>
+      <li><a class="btn" href="https://github.com/arseniykan" target="_blank" rel="me noopener"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>GitHub<span class="sr-only"> (새 탭에서 열림)</span></a></li>
+    </ul>
+
+    <p class="intro">UNIST에서 전기전자공학 석사과정을 밟고 있으며, 학사 학위는 KAIST에서 받았습니다. 피지컬 AI를 연구합니다. GPU 시뮬레이터를 개발하고 그 안에서 강화학습으로 로봇을 학습시킵니다. Kaspi.kz에서 데이터 분석가로, BCG에서 컨설팅 인턴으로 일했습니다. 2026년에는 팀으로 참가해 최적화 그랜드 챌린지에서 958개 팀 중 3위, Wunder Connectome에서 1,448개 팀 중 7위를 차지했습니다.</p>
+    <p class="intro">카자흐스탄 아티라우 출신이며 2021년에 한국에 왔습니다.</p>
+
+    <h2 class="sr-only">주요 분야</h2>
+    <ul class="news rows">
+      <li>
+        <h3 class="when">로봇·시뮬레이션</h3>
+        <p>NVIDIA Isaac Sim 기반 디지털 트윈, 학습하지 않은 부품에도 적용되는 로봇 정책</p>
+      </li>
+      <li>
+        <h3 class="when">최적화</h3>
+        <p>조선소 문제를 다룬 대회에서 검증한 배치·일정 최적화 솔버</p>
+      </li>
+      <li>
+        <h3 class="when">데이터 분석</h3>
+        <p>사용자 1,400만 명이 넘는 서비스의 고객 세분화, 예측 모델, 대시보드</p>
+      </li>
+      <li>
+        <h3 class="when">컨설팅</h3>
+        <p>광업 기업의 생성형 AI 전략, 은행 규제 검토</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="competitions" aria-labelledby="competitions-title">
+    <h2 id="competitions-title">대회</h2>
+    <ul class="news">
+      <li>
+        <p class="when">2026</p>
+        <div>
+          <h3>최적화 그랜드 챌린지(OGC) 2026</h3>
+          <p class="result"><b class="badge">3위</b> 55개국 958개 팀 참가</p>
+          <dl class="facts">
+            <div><dt>수상</dt> <dd>상금 2,500만&nbsp;원</dd></div>
+            <div><dt>주최</dt> <dd>LG&nbsp;CNS, 대한산업공학회</dd></div>
+            <div><dt>장소</dt> <dd>한국</dd></div>
+          </dl>
+          <p>2024년부터 매년 열리는 국제 대회로, 참가 팀은 실제 산업 문제를 푸는 최적화 알고리즘을 개발합니다. 2026년 과제는 조선 분야에서 나왔습니다. 조선소의 한정된 공간에 각 선박 블록을 언제, 어디에, 어떤 방향으로 놓을지 정하는 문제입니다. 블록끼리 충돌하지 않고, 크레인이 위에서 접근할 수 있어야 하며, 납기도 지켜야 합니다. 대회는 6월부터 9월까지 예선, 본선, 상위 6개 팀의 결선 순으로 진행되었습니다.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">2026</p>
+        <div>
+          <h3>Wunder Connectome 2026</h3>
+          <p class="result"><b class="badge">7위</b> 1,448개 팀 참가</p>
+          <dl class="facts">
+            <div><dt>수상</dt> <dd>상금 700달러</dd></div>
+            <div><dt>주최</dt> <dd>Wunder Fund(고빈도 매매 기업)</dd></div>
+            <div><dt>장소</dt> <dd>온라인</dd></div>
+          </dl>
+          <p>실제 시장 데이터를 사용한 두 달간의 머신러닝 대회입니다. 서로 연관된 여러 금융상품의 호가창과 체결 데이터로 향후 가격 움직임을 예측하는 과제였습니다. 데이터는 시장 상태 20,000개로 이루어진 시퀀스였고, 상태마다 특성이 약 200개 있었습니다. 모델은 엄격한 CPU 시간 제한 안에서 실행되어야 했으며, 최종 순위는 비공개 데이터로 정했습니다.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">2024</p>
+        <div>
+          <h3>Global Entrepreneurship Summer School</h3>
+          <p class="result"><b class="badge">선발</b> 실리콘밸리 최종 단계 진출</p>
+          <dl class="facts">
+            <div><dt>수상</dt> <dd>Best Epilogue Award</dd></div>
+            <div><dt>주최</dt> <dd>KAIST</dd></div>
+            <div><dt>장소</dt> <dd>미국 캘리포니아주 산타클라라</dd></div>
+          </dl>
+          <p>선발된 학생을 위한 글로벌 창업 프로그램으로, 2024년 6월에 열렸습니다. 핵심 과제는 팀을 이루어 비즈니스 모델을 만들고 실리콘밸리 투자자에게 발표하는 것이었습니다. 대전 KAIST에서 시작해 실리콘밸리에서 일주일간 이어졌으며, 강의와 멘토링, 기업 방문이 진행되었습니다.</p>
+        </div>
+      </li>
+      <li>
+        <p class="when">2022</p>
+        <div>
+          <h3>하나은행 데이터 사이언스 경진대회</h3>
+          <p class="result"><b class="badge">2위</b> 40개 팀 참가</p>
+          <dl class="facts">
+            <div><dt>수상</dt> <dd>상금 200만&nbsp;원</dd></div>
+            <div><dt>주최</dt> <dd>하나은행</dd></div>
+            <div><dt>장소</dt> <dd>한국</dd></div>
+          </dl>
+          <p>한국의 대형 은행이 2022년 9월부터 12월까지 진행한 데이터 사이언스 대회입니다. 은행 앱 이용 방식을 바탕으로 어떤 고객이 사업을 하는지 예측하는 과제였습니다.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="research" aria-labelledby="research-title">
+    <h2 id="research-title">연구</h2>
+    <h3>로봇에게 정확한 두께로 도장하는 법 가르치기</h3>
+    <p class="intro">도장한 부품은 건조 도막 두께로 평가받기 때문에 표면을 빠짐없이 칠하는 것만으로는 부족합니다. NVIDIA Isaac Sim 기반 GPU 도장 시뮬레이터를 개발하고, 그 안에서 강화학습 정책 두 개를 학습시켰습니다. 첫 번째 정책은 스프레이 건의 경로를 계획합니다. 두 번째 정책은 도막이 쌓이는 정도에 따라 건의 속도, 거리, 각도를 조절합니다. 두 정책 모두 새로운 부품에 추가 학습 없이 적용됩니다.</p>
+  </section>
+
+  <section class="card" id="experience" aria-labelledby="experience-title">
+    <h2 id="experience-title">경력</h2>
+    <ul class="cv">
+      <li>
+        <div class="date">
+          <p class="badge">2025년 3월 – 현재</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>울산</p>
+        </div>
+        <div>
+          <h3>석사과정 연구원</h3>
+          <p class="org">UNIST 신호처리연구실</p>
+          <p>자동차 부품 로봇 도장 산학과제에서 시뮬레이터를 개발하고, 강화학습 정책 두 개를 학습시켜 다른 방법과 비교했습니다. 연구원 14명이 쓰는 연구실 GPU 서버 4대도 관리합니다.</p>
+        </div>
+      </li>
+      <li>
+        <div class="date">
+          <p class="badge">2025년 7월 – 9월</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>카자흐스탄 알마티</p>
+        </div>
+        <div>
+          <h3>컨설팅 인턴</h3>
+          <p class="org">보스턴컨설팅그룹(BCG)</p>
+          <p>광업 기업의 생성형 AI 전략 프로젝트에 참여해 활용 과제 선정부터 도구의 현장 검증까지 함께했습니다. 중앙아시아 은행의 바젤&nbsp;III 규제 요건도 검토했습니다. 지원자 2,000명 중 7명을 뽑는 인턴 전형에서 선발되었습니다.</p>
+        </div>
+      </li>
+      <li>
+        <div class="date">
+          <p class="badge">2024년 10월 – 2025년 2월</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>카자흐스탄 알마티</p>
+        </div>
+        <div>
+          <h3>데이터 분석가</h3>
+          <p class="org">Kaspi.kz</p>
+          <p>활성 사용자 1,400만 명이 넘는 Kaspi Pay의 고객 세분화와 예측 모델을 맡았습니다. 사업 부서가 쓰는 KPI 보고서와 대시보드도 자동화했습니다.</p>
+        </div>
+      </li>
+      <li>
+        <div class="date">
+          <p class="badge">2023년 12월 – 2024년 3월</p>
+          <p class="location"><svg class="icon" aria-hidden="true"><use href="#pin"/></svg>대전</p>
+        </div>
+        <div>
+          <h3>데이터 분석 인턴</h3>
+          <p class="org">StoryDX</p>
+          <p>금융 교육 게임의 사용자 데이터를 분석하고, 데이터베이스에서 대시보드까지 이어지는 파이프라인을 구축했습니다.</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="card" id="education" aria-labelledby="education-title">
+    <h2 id="education-title">학력</h2>
+    <ul class="cv">
+      <li>
+        <div class="date"><p class="badge">2025–2027</p></div>
+        <div>
+          <h3>전기전자공학 석사과정</h3>
+          <p class="org">UNIST</p>
+        </div>
+      </li>
+      <li>
+        <div class="date"><p class="badge">2020–2024</p></div>
+        <div>
+          <h3>전기및전자공학 학사, 산업및시스템공학 부전공</h3>
+          <p class="org">KAIST</p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <h2 id="projects-title">GitHub 프로젝트</h2>
+    <ul class="projects">
+      <li class="card">
+        <h3><a href="https://github.com/arseniykan/drawing-with-llms" target="_blank" rel="noopener">Drawing with LLMs<span class="sr-only"> (새 탭에서 열림)</span></a></h3>
+        <p>텍스트 프롬프트를 10KB 미만의 SVG 그림으로 바꾸는 Kaggle 대회 출품작입니다. Stable Diffusion XL이 그린 이미지를 코드가 다각형으로 다시 그립니다. 1,309개 팀 중 154위를 기록했습니다.</p>
+        <p class="repo"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>2025</p>
+      </li>
+      <li class="card">
+        <h3><a href="https://github.com/arseniykan/llm_explainable_drift" target="_blank" rel="noopener">LLM으로 설명하는 프로세스 변화<span class="sr-only"> (새 탭에서 열림)</span></a></h3>
+        <p>업무 프로세스가 달라진 시점을 통계로 찾고, 언어 모델이 그 변화를 쉬운 말로 설명합니다. GPT, Claude, Gemini를 비교합니다.</p>
+        <p class="repo"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>2025</p>
+      </li>
+      <li class="card">
+        <h3><a href="https://github.com/arseniykan/money-cycle-dashboard" target="_blank" rel="noopener">Money Cycle 대시보드<span class="sr-only"> (새 탭에서 열림)</span></a></h3>
+        <p>금융 교육 게임의 플레이 횟수, 승리, 투자 내역과 플레이어별 페이지를 보여 주는 대화형 대시보드입니다. Python, Dash, Plotly로 만들었으며 가상의 데모 데이터를 사용합니다.</p>
+        <p class="repo"><svg class="icon" aria-hidden="true"><use href="#github"/></svg>2024</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-title">
+    <h2 id="skills-title">기술</h2>
+    <ul class="news rows">
+      <li>
+        <h3 class="when">시뮬레이션·로봇</h3>
+        <p><code>NVIDIA Isaac Sim</code> <code>Isaac Lab</code> <code>MuJoCo</code> <code>Genesis</code> <code>Pinocchio</code></p>
+      </li>
+      <li>
+        <h3 class="when">머신러닝</h3>
+        <p><code>PyTorch</code> <code>PPO</code> <code>Stable Baselines3</code> <code>scikit-learn</code> <code>OpenCV</code></p>
+      </li>
+      <li>
+        <h3 class="when">최적화</h3>
+        <p><code>CP-SAT</code> <code>Gurobi</code> <code>시뮬레이티드 어닐링</code> <code>대규모 이웃 탐색</code></p>
+      </li>
+      <li>
+        <h3 class="when">데이터</h3>
+        <p><code>SQL</code> <code>PySpark</code> <code>ClickHouse</code> <code>Airflow</code> <code>Power BI</code> <code>Tableau</code></p>
+      </li>
+      <li>
+        <h3 class="when">개발</h3>
+        <p><code>Python</code> <code>C++</code> <code>Docker</code> <code>Linux</code> <code>Git</code> <code>Google Cloud</code></p>
+      </li>
+      <li>
+        <h3 class="when">언어</h3>
+        <p>러시아어(모국어), 영어(유창), 카자흐어(고급), 한국어(중급)</p>
+      </li>
+    </ul>
+  </section>
+
+  <section class="social" id="contact" aria-labelledby="contact-title">
+    <h2 id="contact-title">연락처</h2>
+    <ul class="contact-icons">
+      <li><a href="https://www.linkedin.com/in/arseniykan/" target="_blank" rel="me noopener"><svg aria-hidden="true"><use href="#linkedin"/></svg>LinkedIn<span class="sr-only"> (새 탭에서 열림)</span></a></li>
+      <li><a href="https://www.kaggle.com/arseniykan" target="_blank" rel="me noopener"><svg aria-hidden="true"><use href="#kaggle"/></svg>Kaggle<span class="sr-only"> (새 탭에서 열림)</span></a></li>
+      <li><a href="https://github.com/arseniykan" target="_blank" rel="me noopener"><svg aria-hidden="true"><use href="#github"/></svg>GitHub<span class="sr-only"> (새 탭에서 열림)</span></a></li>
+    </ul>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="container">© 강 아르세니. 최종 업데이트: <time datetime="2026-12-26">2026년 12월 26일</time></p>
+</footer>
+
+</body>
+</html>

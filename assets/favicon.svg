@@ -1,8 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <!-- The name as the page writes it: a bold A and a light K -->
-  <rect width="32" height="32" rx="6" fill="#b509ac"/>
-  <g fill="none" stroke="#fff">
-    <path d="M5 25.5 10.75 7.5h1.5L18 25.5M7.4 19.75h8.2" stroke-width="4"/>
-    <path d="M21.75 6v20M28.5 6l-6.75 11.25M23.9 13.7 28.75 26" stroke-width="2"/>
+  <rect width="32" height="32" rx="7" fill="#17708f"/>
+  <g fill="#fff">
+    <path d="M7 5h4v4H7z"/>
+    <path d="M6 10h9v6H6z"/>
+    <path d="M17 12h8v4h-8z"/>
+    <path d="M3 17.5h26l-4.5 7h-18z"/>
   </g>
+  <path d="M4 28q2-1.75 4 0t4 0 4 0 4 0 4 0 4 0" fill="none" stroke="#9fdcf0" stroke-width="2" stroke-linecap="round"/>
 </svg>

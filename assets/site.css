@@ -54,9 +54,10 @@ body {
   padding-top: 57px;
   background: var(--bg);
   color: var(--text);
-  font: 300 1.0625rem/1.55 Roboto, sans-serif;
+  font: 300 1.0625rem/1.55 Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
   text-wrap: pretty;
 }
+:lang(ko) body { line-height: 1.65; word-break: keep-all; } /* Korean lines break between words */
 
 h1, h2, h3, p, ul { margin: 0; }
 ul { padding: 0; list-style: none; }
@@ -65,6 +66,7 @@ h1, h2 { font-weight: 300; line-height: 1.2; }
 h1 { font-size: 2.5rem; }
 h2 { font-size: 2rem; margin-bottom: .75rem; }
 h2::first-letter { text-transform: lowercase; } /* the theme writes its headings small: news, selected publications */
+#projects-title:is(:lang(kk), :lang(ko))::first-letter { text-transform: none; } /* there the heading begins with "GitHub" */
 h3 { font-size: inherit; font-weight: 500; }
 h1, h2, h3, .role, .role-note, { text-wrap: balance; }
 
@@ -116,8 +118,11 @@ main:focus { outline: none; }
 .navbar a:hover, .navbar button:hover { color: var(--theme); text-decoration: none; }
 .navbar button { padding: 0; border: 0; background: none; cursor: pointer; }
 
+.languages { display: flex; margin-left: -.5rem; }
+.languages a { padding: .5rem; text-transform: lowercase; white-space: nowrap; }
+
 .menu { display: flex; margin-left: auto; }
-.menu a { display: block; padding: .5rem; text-transform: lowercase; }
+.menu a { display: block; padding: .5rem; text-transform: lowercase; white-space: nowrap; }
 .menu a::after { /* keeps the width when the word turns bold */
   content: attr(data-text);
   display: block;
@@ -216,7 +221,7 @@ code {
   border-radius: 3px;
   background: var(--code-bg);
   color: var(--code);
-  font: 400 .875rem/1.65 "Roboto Mono", monospace;
+  font: 400 .875rem/1.65 "Roboto Mono", "Noto Sans KR", monospace;
 }
 
 /* ---------- Experience and education, set like the CV page ---------- */
@@ -276,7 +281,7 @@ code {
 
 /* ---------- Narrower windows ---------- */
 
-@media (max-width: 819px) {
+@media (max-width: 899px) {
   .menu-toggle { display: block; order: 2; }
   .theme-toggle { order: 1; margin: 0 .5rem 0 auto; }
   .js .menu { flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; padding: .5rem 7px 1rem; background: var(--bg); border-bottom: 1px solid var(--divider); }
@@ -291,6 +296,7 @@ code {
   .hero { grid-template-columns: 112px minmax(0, 1fr); column-gap: 1.125rem; margin-bottom: 1.25rem; }
   .photo { width: 112px; }
   .hero h1 { margin-bottom: .25rem; font-size: min(2.25rem, 9.25vw); }
+  .hero h1:is(:lang(ru), :lang(kk)) { font-size: min(2.25rem, 8.2vw); }
   .hero .role { font-size: 1.0625rem; }
   .hero .role-note { margin-top: .25rem; font-size: .875rem; line-height: 1.45; }
   .links { gap: .5rem; margin-bottom: 1.5rem; }
@@ -309,13 +315,15 @@ code {
 
 @media (max-width: 349px) {
   .btn .icon { display: none; } /* the words matter more */
+  .facts, .facts div, .facts dt, .facts dd { display: block; } /* long words of Russian and Kazakh need the whole line */
+  .facts div + div { margin-top: .35rem; }
 }
 
 /* ---------- Without JavaScript, and motion ---------- */
 
 html:not(.js) :is(.theme-toggle, .menu-toggle, .progress) { display: none; }
 
-@media (max-width: 819px) { /* the links stand in the page */
+@media (max-width: 899px) { /* the links stand in the page */
   html:not(.js) body { padding-top: 0; }
   html:not(.js) .navbar { position: static; }
   html:not(.js) .navbar .container, html:not(.js) .menu { flex-wrap: wrap; }

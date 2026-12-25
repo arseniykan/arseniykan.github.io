@@ -78,7 +78,9 @@
   links.forEach((a) => a.addEventListener("click", () => { picked = a; follow(); }));
   follow();
 
-  // ---------- Date in the last line, written out in words ----------
-  const date = $("time");
-  date.textContent = new Date(date.dateTime).toLocaleDateString(root.lang, { dateStyle: "long", timeZone: "UTC" });
+  // ---------- Another language opens at the section you are reading ----------
+  $$(".languages a").forEach((a) => a.addEventListener("click", () => {
+    const here = links.find((link) => link.hasAttribute("aria-current"));
+    a.hash = here === links[0] ? "" : here.hash;
+  }));
 })();
