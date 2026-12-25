@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- The name as the page writes it: a bold A and a light K -->
+  <rect width="32" height="32" rx="6" fill="#b509ac"/>
+  <g fill="none" stroke="#fff">
+    <path d="M5 25.5 10.75 7.5h1.5L18 25.5M7.4 19.75h8.2" stroke-width="4"/>
+    <path d="M21.75 6v20M28.5 6l-6.75 11.25M23.9 13.7 28.75 26" stroke-width="2"/>
+  </g>
+</svg>
